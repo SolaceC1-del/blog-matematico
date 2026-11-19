@@ -108,6 +108,11 @@ function restar(A, B) {
 function escalar(k, A) {
   // TODO Workshop 1
   pendiente('escalar', 'Workshop 1');
+  const [filas, columnas] = orden(A);
+  const Resultado = crearMatriz(filas, columnas);
+  for (let c = 0; c < columnas; c++) {
+    Resultado[f][c] = k * A[f][c];
+  }
 }
 
 /**
