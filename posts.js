@@ -32,10 +32,34 @@ const publicaciones = [
 
   {
     id: "05pp",
-    titulo: "Planteamiento de problemas",
-    archivo: "entradas/planteamiento_problemas.js",
+    titulo: "Matrices I",
+    archivo: "entradas/matrices_I.js",
     fecha: "2026-12-03",
-    resumen: "De palabras a ecuación, y validación de soluciones con casos de prueba."
+    resumen: "Definición, tipos, suma y resta, multiplicaciones, transpuesta e inversa 2 × 2."
+  },
+
+  {
+    id: "matrices-2",
+    titulo: "Matrices II: Determinantes",
+    archivo: "entradas/matrices_2.js",
+    fecha: "2026-12-03",
+    resumen: "Determinantes 2 × 2, Sarrus 3 × 3 y cofactores n × n."
+  },
+
+  {
+    id: "matrices-3",
+    titulo: "Matrices III: Sistemas de ecuaciones",
+    archivo: "entradas/matrices_3.js",
+    fecha: "2026-12-03",
+    resumen: "Matriz aumentada, método de Gauss y Gauss-Jordan."
+  },
+
+  {
+    id: "matrices-4",
+    titulo: "Matrices IV",
+    archivo: "entradas/matrices_4.js",
+    fecha: "2026-12-03",
+    resumen: "Inversa n × n, regla de Cramer, ecuaciones cuadráticas y matriciales."
   }
 
   
